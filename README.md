@@ -1,4 +1,4 @@
-# Gaming cafe python project
+# Gaming cafe Database Management System
 
 
 
